@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+*.pt
+candidate_selection/joint_confidence_eval_A_30/
+candidate_selection/trd_export_reproduced/

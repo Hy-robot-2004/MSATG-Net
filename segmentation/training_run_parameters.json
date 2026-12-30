@@ -1,0 +1,162 @@
+{
+  "dgcnn": {
+    "source_run": "exp_sandbag_Ablation_Base",
+    "training_log_parameters": {
+      "model": "msa_dgcnn",
+      "input_dim": 3,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 50,
+      "emb_dim": 3,
+      "use_ms": false,
+      "use_att": false,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "ms_dgcnn": {
+    "source_run": "exp_sandbag_Ablation_MS",
+    "training_log_parameters": {
+      "model": "msa_dgcnn",
+      "input_dim": 3,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 50,
+      "emb_dim": 3,
+      "use_ms": true,
+      "use_att": false,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "att_dgcnn": {
+    "source_run": "exp_sandbag_AttentionOnly",
+    "training_log_parameters": {
+      "model": "msa_dgcnn",
+      "input_dim": 3,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 50,
+      "emb_dim": 3,
+      "use_ms": false,
+      "use_att": true,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "msa_dgcnn": {
+    "source_run": "exp_sandbag_Ablation_MS_Attention",
+    "training_log_parameters": {
+      "model": "msa_dgcnn",
+      "input_dim": 3,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 50,
+      "emb_dim": 3,
+      "use_ms": true,
+      "use_att": true,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "rf_dgcnn": {
+    "source_run": "exp_sandbag_Ablation_RfDGCNN",
+    "training_log_parameters": {
+      "model": "msa_dgcnn",
+      "input_dim": 3,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 50,
+      "emb_dim": 3,
+      "use_ms": false,
+      "use_att": false,
+      "use_repsurf": true,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "pointnet2": {
+    "source_run": "exp_sandbag_PointNet2",
+    "training_log_parameters": {
+      "model": "pointnet2",
+      "input_dim": 6,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 40,
+      "emb_dim": 3,
+      "use_ms": true,
+      "use_att": true,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 4,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "pointweb": {
+    "source_run": "exp_sandbag_PointWeb",
+    "training_log_parameters": {
+      "model": "PointWeb",
+      "input_dim": 6,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 40,
+      "emb_dim": 3,
+      "use_ms": true,
+      "use_att": true,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 4,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  },
+  "litept_s": {
+    "source_run": "exp_sandbag_LitePTDense_v2",
+    "training_log_parameters": {
+      "model": "litept_dense",
+      "input_dim": 6,
+      "num_points": 4096,
+      "seed": 1,
+      "k_local": 20,
+      "k_global": 40,
+      "emb_dim": 3,
+      "use_ms": true,
+      "use_att": true,
+      "use_repsurf": false,
+      "eval_bandwidth": 0.12,
+      "batch_size": 8,
+      "epochs": 50,
+      "lr": 0.001,
+      "weight_decay": 0.0001
+    }
+  }
+}
